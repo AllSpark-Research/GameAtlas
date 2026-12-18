@@ -33,13 +33,13 @@ Across the eight disciplines, agents infer shape from images, preserve geometry 
 
 ## Evaluation and results
 
-GameAtlas records the first submission and the final delivery. During a run, the agent can call `submit_score` for task-specific feedback within its submission budget. The verifier grades the files the agent leaves at delivery. Among the 17 evaluated models, GPT-6-Astra achieves the highest final weighted score, improving from **55.95 to 69.10** out of 100. The [leaderboard](https://allspark-research.github.io/GameAtlas/#leaderboard) includes results by discipline. The [evaluation protocol](docs/evaluation.md) explains how online feedback and final grading work.
+GameAtlas records the first submission and the final delivery. During a run, the agent can call `submit_score` for task-specific feedback within its submission budget. The verifier grades the files the agent leaves at delivery. Among the evaluated models, GPT-6-Astra achieves the highest final weighted score, improving from **55.95 to 69.10** out of 100. The [leaderboard](https://allspark-research.github.io/GameAtlas/#leaderboard) includes results by discipline. The [evaluation protocol](docs/evaluation.md) explains how online feedback and final grading work.
 
 ## Quickstart
 
 ### Run one task
 
-Use Python 3.11+, Docker with Linux/AMD64 support and a vision-capable model endpoint. Allocate about 16 GiB to Docker for one concurrent task. The commands below fetch the harness and one task. While the repositories are private, use a GitHub account with access to clone the repository and run `hf auth login` with read access to the GameAtlas dataset before downloading.
+Use Python 3.11+, Docker with Linux/AMD64 support and a vision-capable model endpoint. Allocate about 16 GiB to Docker for one concurrent task. The commands below fetch the harness and one task.
 
 ```bash
 git clone --depth 1 --filter=blob:none --sparse https://github.com/AllSpark-Research/GameAtlas.git
