@@ -1,10 +1,11 @@
-// GameAtlas supplementary Tables 4 and 5. Tool counts are full-task medians.
+// Tool counts are full-task medians for runs with traceable first and final submissions.
 // Output tokens (millions) and estimated API cost (USD) are per 91-task run.
 window.GAMEATLAS_RESOURCES = {
   "gpt-6-astra": { toolRounds: 82, toolCalls: 115, outputTokensM: 6.72, costUsd: 1521.94 },
   "gpt-6.1-sol": { toolRounds: 88, toolCalls: 124, outputTokensM: 7.74, costUsd: 315.67 },
   "gemini-4-argon": { toolRounds: 122, toolCalls: 148, outputTokensM: 26.51, costUsd: 711.03 },
   "claude-opus-5-5": { toolRounds: 162, toolCalls: 190, outputTokensM: 63.95, costUsd: 2291.05 },
+  "DeepSeek-V4.1-Flash-1214": { toolRounds: 280, toolCalls: 318, outputTokensM: 42.20, costUsd: 165.55 },
   "Kimi-K3.1-Pro": { toolRounds: 84, toolCalls: 112, outputTokensM: 9.16, costUsd: 416.88 },
   "claude-sonnet-5-5": { toolRounds: 160, toolCalls: 167.5, outputTokensM: 74.75, costUsd: 1807.41 },
   "DeepSeek-V4.1-Flash-1017": { toolRounds: 185, toolCalls: 210, outputTokensM: 23.00, costUsd: 45.77 },
